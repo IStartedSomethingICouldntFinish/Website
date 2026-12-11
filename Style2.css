@@ -1,0 +1,41 @@
+@charset "utf-8";
+
+body { 
+	background-color: lemonchiffon;
+}
+
+h1 { 
+	color: aqua; 
+	font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	text-align: center;
+	font-size: 40px;
+	 text-decoration-line: underline;
+  text-decoration-color: hotpink;
+	text-decoration-style: wavy;
+	text-decoration-thickness: 15%;
+}
+
+img { 
+	width: 400px;
+	border: 15px dotted gold;
+	border-radius: 50%;
+}
+
+ul {
+  list-style-type: none;
+  margin: -10px;
+  padding: 0;
+  background-color: aqua;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: hotpink;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #66CDE8;
+}
